@@ -12,8 +12,9 @@ Other potentially helpful links:
 ## Update history
 | date | master revision | new commits | our new HEAD |
 | ---- | --------------- | ----------- | ------------ |
-| Fri Sep 21 11:13:00 2018 +0000 | [cc89c8a8d425e31ec8907d464c433170ce5fd47e](https://github.com/chromium/chromium/tree/cc89c8a8d425e31ec8907d464c433170ce5fd47e) | 2909 | 1ac633e62e77 |
+| Thu Jun 11 20:37:03 2020 +0000 | [8b4d64682c1cedfce00184a0f2242b83bf7a5cf8](https://github.com/chromium/chromium/tree/8b4d64682c1cedfce00184a0f2242b83bf7a5cf8) | 447 | c146b1d37a19 |
 | Tue Jun 18 23:25:21 2019 +0000 | [dfbfd505418e86a6360dde790d4e26108201cd2f](https://github.com/chromium/chromium/tree/dfbfd505418e86a6360dde790d4e26108201cd2f) | 331 | 1823abfc2d4f |
+| Fri Sep 21 11:13:00 2018 +0000 | [cc89c8a8d425e31ec8907d464c433170ce5fd47e](https://github.com/chromium/chromium/tree/cc89c8a8d425e31ec8907d464c433170ce5fd47e) | 2909 | 1ac633e62e77 |
 
 ## Update Instructions
 Initial repo setup (assuming that https://chromium.googlesource.com/chromium/src.git is checked out at `/cr`):
@@ -26,7 +27,7 @@ git -C /cr format-patch --stdout 7a7c8d0cbdef^..origin/master -- net/quic/ net/t
 Subsequent updates should modify `7a7c8d0cbdef^` to the commit hash of the previous git master.
 ```
 cd chromium-quic
-git -C /cr format-patch --stdout 1ac633e62e77..origin/master -- net/quic/ net/tools/quic/ net/third_party/quic/ | git am
+git -C /cr format-patch --stdout dfbfd505418e..origin/master -- net/quic/ net/tools/quic/ net/third_party/quic/ | git am
 ```
 
 Notes:
